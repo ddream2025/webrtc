@@ -17,6 +17,7 @@
 #include "api/audio_codecs/audio_decoder_factory_template.h"
 #include "api/audio_codecs/g711/audio_decoder_g711.h"
 #include "api/audio_codecs/g722/audio_decoder_g722.h"
+#include "api/audio_codecs/aac/audio_decoder_aac.h"
 #if WEBRTC_USE_BUILTIN_ILBC
 #include "api/audio_codecs/ilbc/audio_decoder_ilbc.h"  // nogncheck
 #endif
@@ -57,6 +58,7 @@ rtc::scoped_refptr<AudioDecoderFactory> CreateBuiltinAudioDecoderFactory() {
 #endif
 
       AudioDecoderG722,
+      AudioDecoderAAC,
 
 #if WEBRTC_USE_BUILTIN_ILBC
       AudioDecoderIlbc,

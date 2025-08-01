@@ -78,6 +78,7 @@ PayloadTypeMapper::PayloadTypeMapper()
              2,
              {{kCodecParamNotInNameValueFormat, "111/111"}}},
             63},
+           {{kAacCodecName, 16000, 1}, 96},
            // TODO(solenberg): Remove the hard coded 16k,32k,48k DTMF once we
            // assign payload types dynamically for send side as well.
            {{kDtmfCodecName, 48000, 1}, 110},

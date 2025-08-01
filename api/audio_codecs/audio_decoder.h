@@ -19,6 +19,7 @@
 
 #include "absl/types/optional.h"
 #include "api/array_view.h"
+#include "api/audio_codecs/audio_encoder.h"
 #include "rtc_base/buffer.h"
 
 namespace webrtc {
